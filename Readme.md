@@ -15,7 +15,7 @@ To build real-world web scraping tools using **Scrapy**, while building internal
 
 ---
 
-# 🚀 **DAY 1–2: LEVEL 1 – Beginner Tasks**
+# 🚀 **LEVEL 1 – Beginner Tasks**
 
 ### **Task 1: Scrape Quotes Website**
 
@@ -51,7 +51,7 @@ To build real-world web scraping tools using **Scrapy**, while building internal
 
 ---
 
-# 🚀 **DAY 3–5: LEVEL 2 – Intermediate Tasks**
+# 🚀 **LEVEL 2 – Intermediate Tasks**
 
 ### **Task 4: Build “Appnity Scraping Toolkit” (Reusable Framework)**
 
@@ -92,7 +92,7 @@ Skill: multi-spider project, link extraction, domain-specific scraping.
 
 ---
 
-# 🚀 **DAY 6–8: LEVEL 3 – Advanced Tasks**
+# 🚀 **LEVEL 3 – Advanced Tasks**
 
 ### **Task 7: News Aggregator Crawler**
 
@@ -129,7 +129,7 @@ Configure:
 
 ---
 
-# 🚀 **DAY 9–10: LEVEL 4 – Appnity Real Project**
+# 🚀 **LEVEL 4 – Appnity Real Project**
 
 Choose **ONE** final project from below:
 
